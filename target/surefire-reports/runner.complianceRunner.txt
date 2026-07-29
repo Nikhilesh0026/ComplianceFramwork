@@ -1,0 +1,10 @@
+-------------------------------------------------------------------------------
+Test set: runner.complianceRunner
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 18.12 s <<< FAILURE! -- in runner.complianceRunner
+runner.complianceRunner.runScenario["Create Should create Compliance", "Login Test"](2) -- Time elapsed: 12.39 s <<< FAILURE!
+java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
+	at ComplianceStepdefination.Compliancestepdefination.create_compliance(Compliancestepdefination.java:113)
+	at ✽.Create Compliance enter company name(file:///E:/Razorsignautomation/Razorsignautomation/CSBDD/src/test/resources/featureFolder/compliance.feature:16)
+

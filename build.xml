@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- WARNING: Eclipse auto-generated file.
+              Any modifications will be overwritten.
+              To include a user specific buildfile here, simply create one in the same
+              directory with the processing instruction <?eclipse.ant.import?>
+              as the first entry and export the buildfile again. --><project basedir="." default="build" name="CSBDD">
+    <property environment="env"/>
+    <property name="debuglevel" value="source,lines,vars"/>
+    <property name="target" value="1.8"/>
+    <property name="source" value="1.8"/>
+    <path id="Maven Dependencies.libraryclasspath">
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-java/7.34.3/cucumber-java-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-core/7.34.3/cucumber-core-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-gherkin/7.34.3/cucumber-gherkin-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.34.3/cucumber-gherkin-messages-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/gherkin/36.1.0/gherkin-36.1.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/messages/30.1.0/messages-30.1.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/messages-ndjson/0.3.2/messages-ndjson-0.3.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/pretty-formatter/2.4.1/pretty-formatter-2.4.1.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/query/14.7.0/query-14.7.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/teamcity-formatter/0.2.0/teamcity-formatter-0.2.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/testng-xml-formatter/0.7.0/testng-xml-formatter-0.7.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/usage-formatter/0.1.0/usage-formatter-0.1.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/tag-expressions/8.1.0/tag-expressions-8.1.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-expressions/18.1.0/cucumber-expressions-18.1.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-json-formatter/0.3.2/cucumber-json-formatter-0.3.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/datatable/7.34.3/datatable-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-plugin/7.34.3/cucumber-plugin-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/docstring/7.34.3/docstring-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/html-formatter/22.3.0/html-formatter-22.3.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/junit-xml-formatter/0.11.0/junit-xml-formatter-0.11.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/ci-environment/12.0.0/ci-environment-12.0.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/cucumber/cucumber-testng/7.34.3/cucumber-testng-7.34.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-java/4.39.0/selenium-java-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-api/4.39.0/selenium-api-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.39.0/selenium-chrome-driver-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.39.0/selenium-chromium-driver-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-json/4.39.0/selenium-json-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.39.0/selenium-manager-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.39.0/selenium-devtools-v141-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.39.0/selenium-devtools-v142-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v143/4.39.0/selenium-devtools-v143-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.39.0/selenium-edge-driver-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.39.0/selenium-firefox-driver-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-http/4.39.0/selenium-http-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.39.0/selenium-ie-driver-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.39.0/selenium-remote-driver-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-api/1.56.0/opentelemetry-api-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-context/1.56.0/opentelemetry-context-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-common/1.56.0/opentelemetry-common-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.56.0/opentelemetry-exporter-logging-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.56.0/opentelemetry-sdk-common-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.56.0/opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.56.0/opentelemetry-sdk-extension-autoconfigure-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.56.0/opentelemetry-sdk-trace-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.56.0/opentelemetry-sdk-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.56.0/opentelemetry-sdk-metrics-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.56.0/opentelemetry-sdk-logs-1.56.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/net/bytebuddy/byte-buddy/1.18.2/byte-buddy-1.18.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-os/4.39.0/selenium-os-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/commons/commons-exec/1.6.0/commons-exec-1.6.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.39.0/selenium-safari-driver-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/seleniumhq/selenium/selenium-support/4.39.0/selenium-support-4.39.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/io/github/bonigarcia/webdrivermanager/6.3.3/webdrivermanager-6.3.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/github/docker-java/docker-java/3.6.0/docker-java-3.6.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/github/docker-java/docker-java-core/3.6.0/docker-java-core-3.6.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/github/docker-java/docker-java-api/3.6.0/docker-java-api-3.6.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.19.2/jackson-annotations-2.19.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.19.2/jackson-databind-2.19.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.19.2/jackson-core-2.19.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.6.0/docker-java-transport-httpclient5-3.6.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/github/docker-java/docker-java-transport/3.6.0/docker-java-transport-3.6.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.4.3/httpclient5-5.4.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/poi/poi-ooxml/5.2.3/poi-ooxml-5.2.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/poi/poi/5.2.3/poi-5.2.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/zaxxer/SparseBitSet/1.2/SparseBitSet-1.2.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/poi/poi-ooxml-lite/5.2.3/poi-ooxml-lite-5.2.3.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/xmlbeans/xmlbeans/5.1.1/xmlbeans-5.1.1.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/com/github/virtuald/curvesapi/1.07/curvesapi-1.07.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/logging/log4j/log4j-api/2.18.0/log4j-api-2.18.0.jar"/>
+        <pathelement location="C:/Users/Admin``/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar"/>
+    </path>
+    <path id="CSBDD.classpath">
+        <pathelement location="target/classes"/>
+        <pathelement location="target/test-classes"/>
+        <path refid="Maven Dependencies.libraryclasspath"/>
+    </path>
+    <target name="init">
+        <mkdir dir="target/classes"/>
+        <mkdir dir="target/test-classes"/>
+        <copy includeemptydirs="false" todir="target/classes">
+            <fileset dir="src/main/java">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+            </fileset>
+        </copy>
+        <copy includeemptydirs="false" todir="target/classes">
+            <fileset dir="src/main/resources">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+                <exclude name="**"/>
+            </fileset>
+        </copy>
+        <copy includeemptydirs="false" todir="target/test-classes">
+            <fileset dir="src/test/java">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+            </fileset>
+        </copy>
+        <copy includeemptydirs="false" todir="target/test-classes">
+            <fileset dir="src/test/resources">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+                <exclude name="**"/>
+            </fileset>
+        </copy>
+    </target>
+    <target name="clean">
+        <delete dir="target/classes"/>
+        <delete dir="target/test-classes"/>
+    </target>
+    <target depends="clean" name="cleanall"/>
+    <target depends="build-subprojects,build-project" name="build"/>
+    <target name="build-subprojects"/>
+    <target depends="init" name="build-project">
+        <echo message="${ant.project.name}: ${ant.file}"/>
+        <javac debug="true" debuglevel="${debuglevel}" destdir="target/classes" includeantruntime="false" source="${source}" target="${target}">
+            <src path="src/main/java"/>
+            <src path="src/main/resources"/>
+            <exclude name="**"/>
+            <classpath refid="CSBDD.classpath"/>
+        </javac>
+        <javac debug="true" debuglevel="${debuglevel}" destdir="target/test-classes" includeantruntime="false" source="${source}" target="${target}">
+            <src path="src/test/java"/>
+            <src path="src/test/resources"/>
+            <exclude name="**"/>
+            <classpath refid="CSBDD.classpath"/>
+        </javac>
+    </target>
+    <target description="Build all projects which reference this project. Useful to propagate changes." name="build-refprojects"/>
+    <target description="copy Eclipse compiler jars to ant lib directory" name="init-eclipse-compiler">
+        <copy todir="${ant.library.dir}">
+            <fileset dir="${ECLIPSE_HOME}/plugins" includes="org.eclipse.jdt.core_*.jar"/>
+        </copy>
+        <unzip dest="${ant.library.dir}">
+            <patternset includes="jdtCompilerAdapter.jar"/>
+            <fileset dir="${ECLIPSE_HOME}/plugins" includes="org.eclipse.jdt.core_*.jar"/>
+        </unzip>
+    </target>
+    <target description="compile project with Eclipse compiler" name="build-eclipse-compiler">
+        <property name="build.compiler" value="org.eclipse.jdt.core.JDTCompilerAdapter"/>
+        <antcall target="build"/>
+    </target>
+</project>
